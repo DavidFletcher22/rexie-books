@@ -21,7 +21,7 @@ export default function Hero() {
           </div>
 
           <p className="hero-sub">
-            A children&rsquo;s book for grown‑ups, housebroken by nothing.
+            A children&rsquo;s book. For Grown&#8209;ups.
           </p>
 
           {/* Frosted glass dock holding the main call to action. */}
